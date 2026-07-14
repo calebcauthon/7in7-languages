@@ -27,3 +27,7 @@ Everything is a message, so they just kept saying "I hear you."
 Why did the seven-language scholar bring a fork to the keyboard?
 
 Because they heard you should try a new language every week — and they wanted to be ready to Clojure one and Scala another.
+
+Why did the README go to therapy?
+
+It had too many unresolved merge conflicts and couldn't `rebase` its identity.
