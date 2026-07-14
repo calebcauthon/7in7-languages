@@ -23,3 +23,7 @@ In case of a `NoMethodError` — they don't want to get rained on by nil.
 Why was the Io developer so calm during outages?
 
 Everything is a message, so they just kept saying "I hear you."
+
+Why did the seven-language scholar bring a fork to the keyboard?
+
+Because they heard you should try a new language every week — and they wanted to be ready to Clojure one and Scala another.
